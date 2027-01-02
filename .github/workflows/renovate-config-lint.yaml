@@ -24,7 +24,7 @@ jobs:
     outputs:
       reason: ${{ steps.validate.outputs.reason }}
     container:
-      image: renovate/renovate:45.12.1@sha256:2b85a6298319d2e1261293e00cec9009cbf47915f69828219e7c87c1b861f8ce
+      image: renovate/renovate:45.43.5@sha256:56a9f35bddccdc57cd512db4c3e6a3a9f93cf2f875e12228c7bfdba41105c98c
       options: --user 0
     permissions:
       contents: read
@@ -52,7 +52,7 @@ jobs:
     outputs:
       reason: ${{ steps.lookup.outputs.reason }}
     container:
-      image: renovate/renovate:45.12.1@sha256:2b85a6298319d2e1261293e00cec9009cbf47915f69828219e7c87c1b861f8ce
+      image: renovate/renovate:45.43.5@sha256:56a9f35bddccdc57cd512db4c3e6a3a9f93cf2f875e12228c7bfdba41105c98c
       options: --user 0
     permissions:
       contents: read
